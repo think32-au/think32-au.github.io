@@ -1,0 +1,5 @@
+.env
+.env.*
+.DS_Store
+# Sources stay on this Mac only; never pushed to this public repo
+public-encrypted/
